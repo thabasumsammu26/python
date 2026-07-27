@@ -1,2 +1,1 @@
-# python
-daily practice
+
